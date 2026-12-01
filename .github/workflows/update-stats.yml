@@ -17,7 +17,9 @@ jobs:
       - name: Baixar repositorio
         uses: actions/checkout@v4
 
-      - name: Executar atualizacao
+          - name: Executar atualizacao
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/update_stats.py
 
       - name: Salvar atualizacao
