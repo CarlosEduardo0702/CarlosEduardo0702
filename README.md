@@ -53,9 +53,8 @@ Recife, PE. Estudante de Análise e Desenvolvimento de Sistemas (FICR) e tutor d
 
 ---
 
-## Stats
+## Estatísticas
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CarlosEduardo0702&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosEduardo0702&layout=compact&theme=dark&hide_border=true" />
-</p>
+<!-- STATS_START -->
+Atualizando estatísticas...
+<!-- STATS_END -->
