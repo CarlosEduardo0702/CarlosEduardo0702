@@ -68,12 +68,13 @@ jobs:
               if languages else "Ainda não definida"
           )
 
-          stats = f"""- **Repositórios públicos:** {profile['public_repos']}
-          - **Seguidores:** {profile['followers']}
-          - **Estrelas recebidas:** {stars}
-          - **Forks:** {forks}
-          - **Linguagem mais frequente:** {top_language}
-          """
+      stats = "\n".join([
+    f"- **Repositórios públicos:** {profile['public_repos']}",
+    f"- **Seguidores:** {profile['followers']}",
+    f"- **Estrelas recebidas:** {stars}",
+    f"- **Forks:** {forks}",
+    f"- **Linguagem mais frequente:** {top_language}"
+])
 
           readme_path = "README.md"
 
